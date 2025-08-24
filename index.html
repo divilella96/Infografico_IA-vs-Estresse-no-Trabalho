@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infográfico: IA vs. Estresse no Trabalho</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAFC;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #0A9396, #005F73);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center my-12">
+            <h1 class="text-4xl md:text-6xl font-black gradient-text mb-4">A Revolução Silenciosa da IA</h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">Como a automação inteligente está a remodelar o local de trabalho para reduzir o stress e revalorizar o capital humano.</p>
+        </header>
+
+        <section id="crisis" class="my-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                    <h2 class="text-3xl font-bold text-[#005F73] mb-4">A Crise da Carga de Trabalho Moderna</h2>
+                    <p class="text-gray-600 mb-6">O stress ocupacional crónico leva à Síndrome de Burnout, um estado de esgotamento caracterizado por três dimensões principais. A automação de tarefas repetitivas ataca diretamente as suas causas.</p>
+                    <div class="text-center">
+                        <p class="text-5xl font-black text-[#CA6702]">33%</p>
+                        <p class="text-gray-500 mt-2">dos médicos brasileiros apresentam sinais de burnout, em parte devido a tarefas administrativas repetitivas.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                    <h3 class="text-2xl font-bold text-center text-[#005F73] mb-4">As Três Dimensões do Burnout</h3>
+                    <div class="chart-container h-64 md:h-80">
+                        <canvas id="burnoutChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sectors" class="my-16">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-[#005F73] mb-2 text-center">Zonas de Alta Pressão</h2>
+                <p class="text-gray-600 mb-8 text-center max-w-3xl mx-auto">Certos setores são particularmente vulneráveis ao stress devido a tarefas repetitivas e de alto volume. A IA oferece soluções direcionadas para os "pontos de dor" mais críticos de cada indústria.</p>
+                <div class="chart-container h-96 md:h-[450px] max-w-4xl">
+                    <canvas id="industryStressChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="solution" class="my-16">
+            <div class="bg-[#005F73] text-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold mb-2 text-center">A Solução: Automação Inteligente</h2>
+                <p class="mb-8 text-center max-w-3xl mx-auto opacity-90">Não se trata de uma única tecnologia, mas da sinergia estratégica de três componentes que automatizam processos de ponta a ponta, aliviando a carga mental e o stress.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-white/10 p-6 rounded-lg">
+                        <h3 class="text-2xl font-bold text-[#94D2BD] mb-2">RPA</h3>
+                        <p class="font-bold mb-2">As Mãos Digitais</p>
+                        <p class="text-sm opacity-80">Executa tarefas repetitivas baseadas em regras, como copiar e colar dados entre sistemas.</p>
+                    </div>
+                    <div class="bg-white/10 p-6 rounded-lg">
+                        <h3 class="text-2xl font-bold text-[#E9D8A6] mb-2">IA (ML & PLN)</h3>
+                        <p class="font-bold mb-2">O Cérebro Cognitivo</p>
+                        <p class="text-sm opacity-80">Analisa dados não estruturados e toma decisões, como classificar e-mails ou extrair dados de PDFs.</p>
+                    </div>
+                    <div class="bg-white/10 p-6 rounded-lg">
+                        <h3 class="text-2xl font-bold text-[#EE9B00] mb-2">BPM</h3>
+                        <p class="font-bold mb-2">O Sistema Nervoso</p>
+                        <p class="text-sm opacity-80">Orquestra o fluxo de trabalho completo, gerindo a transição de tarefas entre bots, IA e humanos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="roi" class="my-16">
+            <h2 class="text-3xl font-bold text-[#005F73] mb-2 text-center">O ROI do Bem-Estar</h2>
+            <p class="text-gray-600 mb-8 text-center max-w-3xl mx-auto">A automação com IA atua como um catalisador para um ciclo virtuoso: funcionários menos stressados são mais satisfeitos, produtivos e inovadores.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="bg-white rounded-lg shadow-lg p-6 md:p-8 text-center">
+                    <p class="text-7xl font-black text-[#0A9396]">92%</p>
+                    <p class="text-gray-600 mt-2 text-lg">das empresas que implementaram RPA registaram um aumento na satisfação no trabalho entre os seus funcionários.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                    <h3 class="text-2xl font-bold text-center text-[#005F73] mb-4">Impacto da IA Generativa</h3>
+                     <p class="text-gray-500 text-center mb-4 text-sm">Engenheiros de software que usaram IA concluíram tarefas até duas vezes mais rápido e relataram maior satisfação.</p>
+                    <div class="chart-container h-64 md:h-72">
+                        <canvas id="productivityChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="collaboration" class="my-16">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-[#005F73] mb-2 text-center">O Futuro é Colaborativo</h2>
+                <p class="text-gray-600 mb-8 text-center max-w-3xl mx-auto">O modelo "Human-in-the-Loop" (HITL) garante que a eficiência da automação seja combinada com a responsabilidade e a sabedoria do julgamento humano.</p>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-4 text-center">
+                    <div class="p-4 rounded-lg bg-blue-100 text-blue-800 w-48">
+                        <p class="font-bold">1. IA Processa</p>
+                        <p class="text-sm">A IA faz uma previsão ou recomendação.</p>
+                    </div>
+                    <div class="text-2xl font-bold text-[#0A9396]">&rarr;</div>
+                    <div class="p-4 rounded-lg bg-amber-100 text-amber-800 w-48">
+                        <p class="font-bold">2. Baixa Confiança?</p>
+                        <p class="text-sm">O caso é encaminhado para um especialista humano.</p>
+                    </div>
+                    <div class="text-2xl font-bold text-[#CA6702]">&rarr;</div>
+                    <div class="p-4 rounded-lg bg-teal-100 text-teal-800 w-48">
+                        <p class="font-bold">3. Humano Decide</p>
+                        <p class="text-sm">O especialista toma a decisão final e dá feedback.</p>
+                    </div>
+                    <div class="text-2xl font-bold text-[#005F73]">&circlearrowleft;</div>
+                     <div class="p-4 rounded-lg bg-gray-200 text-gray-800 w-48">
+                        <p class="font-bold">4. IA Aprende</p>
+                        <p class="text-sm">O modelo melhora a sua precisão para casos futuros.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center my-12">
+            <p class="text-gray-600">A verdadeira importância da IA não reside em imitar a inteligência humana, mas em libertar-nos para sermos mais plenamente <span class="font-bold gradient-text">humanos no trabalho</span>.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+        
+        const wrapLabel = (label, maxWidth = 16) => {
+            if (label.length <= maxWidth) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + word).length > maxWidth && currentLine.length > 0) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            }
+            lines.push(currentLine.trim());
+            return lines;
+        };
+
+        const brilliantBlues = {
+            tealDark: '#005F73',
+            teal: '#0A9396',
+            tealLight: '#94D2BD',
+            sand: '#E9D8A6',
+            orange: '#EE9B00',
+            orangeDark: '#CA6702',
+            rust: '#BB3E03',
+        };
+
+        const burnoutCtx = document.getElementById('burnoutChart').getContext('2d');
+        new Chart(burnoutCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Exaustão Emocional', 'Despersonalização', 'Diminuição da Realização Pessoal'],
+                datasets: [{
+                    label: 'Dimensões do Burnout',
+                    data: [45, 30, 25],
+                    backgroundColor: [brilliantBlues.teal, brilliantBlues.orange, brilliantBlues.rust],
+                    borderColor: '#F8FAFC',
+                    borderWidth: 4,
+                    hoverOffset: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const industryCtx = document.getElementById('industryStressChart').getContext('2d');
+        const industryLabels = ['Saúde', 'Atendimento ao Cliente', 'Serviços Financeiros', 'Varejo e Logística', 'Manufatura'];
+        new Chart(industryCtx, {
+            type: 'bar',
+            data: {
+                labels: industryLabels.map(label => wrapLabel(label)),
+                datasets: [{
+                    label: 'Índice de Tarefas Repetitivas/Stress',
+                    data: [90, 85, 75, 70, 65],
+                    backgroundColor: [
+                        brilliantBlues.tealDark, 
+                        brilliantBlues.teal, 
+                        brilliantBlues.tealLight, 
+                        brilliantBlues.orange, 
+                        brilliantBlues.orangeDark
+                    ],
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        grid: {
+                            display: false
+                        }
+                    },
+                    y: {
+                        grid: {
+                            display: false
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+        
+        const productivityCtx = document.getElementById('productivityChart').getContext('2d');
+        new Chart(productivityCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Sem IA', 'Com IA'],
+                datasets: [{
+                    label: 'Velocidade de Conclusão',
+                    data: [1, 2],
+                    backgroundColor: [brilliantBlues.tealLight, brilliantBlues.tealDark],
+                    borderRadius: 4,
+                    maxBarThickness: 60
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            callback: function(value) {
+                                return value + 'x';
+                            }
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false,
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
